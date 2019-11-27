@@ -1,3 +1,3 @@
 ***
-![Sportjet_logo](https://i.ibb.co/wBmV4mh/logo.png)
+![Sportjet_logo](https://i.ibb.co/sQj2nRZ/logo.png)
 ***
